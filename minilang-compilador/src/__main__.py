@@ -21,4 +21,5 @@ def main():
         return 1
 
 
-# Arquivo reservado para etapas posteriores da atividade.
+if __name__ == "__main__":
+    sys.exit(main())

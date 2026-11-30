@@ -85,7 +85,7 @@ As restrições abaixo não alteram as produções da gramática: elas são veri
 - Uma variável utilizada em uma expressão deve ter sido definida por uma atribuição anterior.
 - Os operandos dos operadores aritméticos `+`, `-`, `*` e `/` devem ser inteiros.
 - A divisão exige um divisor diferente de zero.
-- Os operadores relacionais `<`, `>`, `<=`, `>=`, `==` e `!=` exigem operandos compatíveis; neste projeto, inteiros são comparados entre si e booleanos são comparados entre si.
+- Os operadores de ordem `<`, `>`, `<=` e `>=` exigem dois operandos inteiros. Os operadores de igualdade `==` e `!=` exigem operandos do mesmo tipo: inteiro com inteiro ou booleano com booleano (`1 == true` é tipo incompatível).
 - As condições de `if`, `while` e `for` devem produzir um valor booleano.
 - A inicialização e a atualização de `for` devem ser atribuições válidas; a condição deve ser uma expressão booleana.
 
