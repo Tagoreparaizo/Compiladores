@@ -62,7 +62,7 @@ Consulte `docs/gramatica.md` para a gramática, a tabela de tokens e a tabela de
 
 - Tágore Campos Paraizo
 - Rafael Passos Sampaio
-- [nome do terceiro integrante]
+- Gabriel Moura Feitosa de Melo
 
 ## Ferramentas de IA utilizadas
 
