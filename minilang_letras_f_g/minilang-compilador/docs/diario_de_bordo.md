@@ -40,6 +40,6 @@ Com essa revisão, compreendi melhor a importância de não utilizar diretamente
 
 ## Registro geral de validação
 
-- As letras (f) e (g) foram desenvolvidas por [nomes], com apoio do Claude (Claude Sonnet 5.5).
+- As letras (f) e (g) foram desenvolvidas por Gabriel Moura, com apoio do Claude (Claude Sonnet 5.5).
 - Os artefatos dessas etapas foram revisados e testados pelos responsáveis antes de serem considerados concluídos.
 - A letra (h) ainda não foi concluída e deverá ser registrada em nova atualização do diário.
